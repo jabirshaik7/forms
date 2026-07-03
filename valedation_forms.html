@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>validation forms</title>
+</head>
+<body>
+    <h1 style="display: flex; text-align: center; color:darkgreen;">Student Registration form</h1>
+    <br><br>
+    <table style="display: flex;">
+    <form action="/submit" method="post" style="text-align: center;">
+        <!-- name field --->
+        <label for="name"> Student Name:</label>
+        <input type="text" id="name" name="name" required minlength="2" maxlength="30">
+        <br><br>
+
+        <!--Email field-->
+        <label for="email">Student Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <!--password field-->
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required minlength="8">
+        <br><br>
+
+        <!--Branch field-->
+        <label for="Branch">Branch:</label>
+        <input type="branch" id="branch" name="branch" required>
+        <br><br>
+
+        <!--college field--->
+        <label for="college">College:</label>
+        <input type="college" id="college" name="collage" required>
+        <br><br>
+
+        <!--phone number with pattern-->>
+        <label for="phone">phone:</label>
+        <input type="tel" id="phone" name="phone"
+               pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+               placeholder="123-456-7890"
+               title="Format:123-456-7890" required>
+        <br><br>
+        
+        <button type="submit">Submit</button>        
+    </form>
+    </table>
+    <script>
+        
+    </script>
+</body>
+</html>
